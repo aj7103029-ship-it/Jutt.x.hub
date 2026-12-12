@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "SocialHub Pro",
+    "slug": "socialhub-pro",
+    "version": "1.0.0",
+    "scheme": "socialhub",
+    "orientation": "portrait",
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-google-signin/google-signin"
+    ],
+    "android": {
+      "package": "com.socialhub.pro",
+      "googleServicesFile": "./google-services.json"
+    },
+    "ios": {
+      "bundleIdentifier": "com.socialhub.pro",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    }
+  }
+}
